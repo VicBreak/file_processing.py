@@ -1,0 +1,5 @@
+Python is amazing
+File handling is useful
+I enjoy solving coding challenges
+Practice makes perfect
+Learning everyday improves skills
